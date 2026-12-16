@@ -1,18 +1,16 @@
-Projet S1 --  DILIBERTO Andréa / BRACHETTO BARBUSE Nolann / SOULIER Adrien / BESANCON Antony
+Projet S1 --  DILIBERTO Andrea / BRACHETTO BARBUSE Nolann / SOULIER Adrien / BESANCON Antony
 
-Chef du projet = DILIBERTO Andréa
-
+Chef du projet = SOULIER Adrien
+Responsable des envois = DILIBERTO Andrea
 
 Disposition des modules :
   - Caisse : Nolann
-  - Boissons : Andréa
+  - Boissons : Andrea
   - Interface : Adrien
   - Statistiques : Antony
 
+Planning :
+  Prévu :
 
- ( (
-     ) )
-  .........
-  |       |]
-  \       /
-   `-----'
+
+  Réel:
