@@ -20,3 +20,6 @@ Planning :
 
   Réel:
   - 16/12 : Connaissance du sujet, répartition des modules et création du github.
+
+
+  -Utilisation de l'IA pour comprendre les consignes et quel tâche chacun doit réaliser.
