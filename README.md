@@ -10,9 +10,9 @@ Disposition des modules :
   - Statistiques : Antony
 
 
-.    ( (
-.     ) )
-.  ........
-.  |      |]
-.  \      /
-.   `----'
+     ( (
+      ) )
+   ........
+   |      |]
+   \      /
+    `----'
