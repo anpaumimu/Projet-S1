@@ -6,7 +6,7 @@ Responsable des envois = DILIBERTO Andrea
 Disposition des modules :
   - Caisse : Adrien
   - Boissons : Andrea
-  - Interface : Nolan
+  - Interface : Nolann
   - Statistiques : Antony
 
 Planning :
