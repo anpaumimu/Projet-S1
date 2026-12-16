@@ -11,7 +11,7 @@ Disposition des modules :
 
 Planning :
   Prévu :
-  -  16/12 : Connaissance du sujet, répartition des modules et création du github.
+  - 16/12 : Connaissance du sujet, répartition des modules et création du github.
   - 20/12 : Réunion vacance pour commencer le code et s'aider si besoin à comprendre toute les tâches que chacun doit réaliser
   - 22/12 : Mise en commun de ce qu'on a fait et voir ce que ca donne une fois compilation
   - 26/12 : Fin des fêtes, reprise en commun et correction des problèmes pour être prêt au rendu du lendemain.
