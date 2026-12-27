@@ -132,5 +132,3 @@ void afficher_caisse(const struct Caisse *caisse) {
     }
     printf("\n");
 }
-    printf("Total en caisse : %d,%02d EUR (%d centimes)\n", total / 100, total % 100, total);
-}
